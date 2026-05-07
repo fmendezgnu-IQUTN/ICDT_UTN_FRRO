@@ -1,2 +1,7 @@
 # ICDT_UTN_FRRO
-Pruebas de programa para resolución de intercambiadores de calor doble tubo
+
+Programa en fase alpha para resolución de intercambiadores de calor doble tubo.
+
+Dirigido a estudiantes de Ingeniería Química, UTN Facultad Regional Rosario, para la materia Tecnología de la Energía Térmica
+
+Ing. Qco. Franco Jesús Méndez
